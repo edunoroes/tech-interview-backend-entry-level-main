@@ -1,0 +1,4 @@
+mark_cart_as_abandoned_job:
+  cron: '0 */1 * * *'
+  class: MarkCartAsAbandonedJob
+  description: "Mark carts as abandoned after 3 hours and remove abandoned carts after 7 days"
